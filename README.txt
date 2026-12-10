@@ -22,12 +22,6 @@
 - GitHub 저장소: https://github.com/prsnt995/prsntcv
 - GitHub Pages: https://prsnt995.github.io/prsntcv/
 
-[AI 사용 서약]
-본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
-Gemini, Copilot 등)를 사용하지 않고 직접 작성했습니다.
-참고한 자료는 아래 "참고 사이트"에 모두 적었으며,
-제출한 코드에 대해 설명을 요청받으면 직접 설명할 수 있습니다.
-
 학번: 2025101369
 이름: PARSHANT
 날짜: 2026. 12. 10.
