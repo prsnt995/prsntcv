@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parshant | Portfolio</title>
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- 1. Header -->
+    <header>
+        <nav class="navbar">
+            <a href="#hero" class="logo">Parshant</a>
+
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content fade-in">
+                <h1>Hi, I'm Parshant</h1>
+                <p>IT &amp; Full-Stack Web / Mobile App Developer based in Seoul, South Korea.</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </section>
+
+        <!-- 3. About Section -->
+        <section id="about" class="section" data-aos="fade-up">
+            <h2>About Me</h2>
+            <div class="about-box">
+                <img src="images/profile.jpg" alt="Portrait photo of Parshant" class="profile-img">
+                <div class="about-text">
+                    <p>
+                        I am a Full-Stack Web &amp; Mobile Application Developer and Research Consultant based in Seoul
+                        (Sahmyook University). I am the founder of <strong>NOEUL Enterprises</strong> and the brand
+                        <strong>NOEUL</strong>, building scalable web platforms and cross-platform apps.
+                    </p>
+                    <p>
+                        <strong>Brand:</strong> <a href="https://www.noeul.me" target="_blank"
+                            rel="noopener">www.noeul.me</a> &nbsp;|&nbsp;
+                        <strong>Business:</strong> <a href="https://www.noeulenterprises.com" target="_blank"
+                            rel="noopener">www.noeulenterprises.com</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills Section -->
+        <section id="skills" class="section" data-aos="fade-up">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <div class="skill-item">HTML5 &amp; CSS3</div>
+                <div class="skill-item">JavaScript (ES6+)</div>
+                <div class="skill-item">TypeScript / React / Next.js</div>
+                <div class="skill-item">React Native / Flutter</div>
+                <div class="skill-item">Node.js &amp; Python</div>
+                <div class="skill-item">SQL / NoSQL</div>
+                <div class="skill-item">Git &amp; CI/CD</div>
+            </div>
+        </section>
+
+        <!-- 5. Projects Section -->
+        <section id="projects" class="section" data-aos="fade-up">
+            <h2>Projects</h2>
+            <div class="project-list">
+                <article class="project-card" data-title="NOEUL Enterprises (www.noeulenterprises.com)"
+                    data-desc="Web & Application Development Studio in Seoul. Architected and launched end-to-end web platforms, backend logic, hosting infrastructure, and domain operations.">
+                    <img src="images/work2.svg" alt="NOEUL Enterprises project preview">
+                    <div class="card-body">
+                        <h3>NOEUL Enterprises</h3>
+                        <p>Web &amp; Application Development Studio (www.noeulenterprises.com).</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-title="NOEUL Brand (www.noeul.me)"
+                    data-desc="Personal brand and digital product showcase featuring responsive UI/UX workflows, cross-device compatibility, and modern web architecture.">
+                    <img src="images/work3.svg" alt="NOEUL Brand project preview">
+                    <div class="card-body">
+                        <h3>NOEUL Brand</h3>
+                        <p>Personal brand &amp; digital products (www.noeul.me).</p>
+                    </div>
+                </article>
+
+
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="section" data-aos="fade-up">
+            <h2>Contact</h2>
+            <div class="contact-box">
+                <p>Email: <a href="mailto:parshanttanwar995@gmail.com">parshanttanwar995@gmail.com</a></p>
+                <p>Brand: <a href="https://www.noeul.me" target="_blank" rel="noopener">www.noeul.me</a></p>
+                <p>Business: <a href="https://www.noeulenterprises.com" target="_blank"
+                        rel="noopener">www.noeulenterprises.com</a></p>
+                <p>Location: Seoul, South Korea</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Parshant | NOEUL Enterprises. All rights reserved.</p>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal hidden" id="projectModal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal" type="button" aria-label="Close modal">&times;</button>
+            <h3 id="modalTitle">Project Title</h3>
+            <p id="modalDesc">Project description goes here.</p>
+        </div>
+    </div>
+
+    <!-- AOS Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
